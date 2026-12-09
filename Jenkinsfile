@@ -10,16 +10,6 @@ pipeline {
     }
 
     stages {
-        stage('Pruebas Web (Playwright)') {
-            steps {
-                dir('webspeakeasy}') {
-                    bat 'npm ci'
-                    bat 'npx playwright install chromium'
-                    bat 'npx playwright test'
-                }
-            }
-        }
-
         stage('Pruebas Movil (Flutter)') {
             steps {
                 dir('speakeasyMovil') {
@@ -27,20 +17,6 @@ pipeline {
                     bat "\"${FLUTTER_BAT}\" test"
                 }
             }
-        }
-    }
-
-    post {
-        always {
-            junit allowEmptyResults: true, testResults: 'webspeakeasy}/test-results/junit.xml'
-            publishHTML(target: [
-                allowMissing: true,
-                alwaysLinkToLastBuild: true,
-                keepAll: true,
-                reportDir: 'webspeakeasy}/playwright-report',
-                reportFiles: 'index.html',
-                reportName: 'Reporte de Playwright'
-            ])
         }
     }
 }

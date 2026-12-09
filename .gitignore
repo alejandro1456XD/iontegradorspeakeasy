@@ -3,6 +3,7 @@ node_modules/
 test-results/
 playwright-report/
 playwright/.cache/
+bdd-results/
 npm-debug.log*
 
 # Flutter/Dart

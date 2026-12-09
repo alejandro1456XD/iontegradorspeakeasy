@@ -1,25 +1,41 @@
 pipeline {
     agent any
+
+    options {
+        timestamps()
+    }
+
     stages {
-        stage('Instalar dependencias') {
+        stage('Pruebas E2E (Playwright)') {
             steps {
-                bat 'npm install'
+                dir('webspeakeasy}') {
+                    bat 'npm ci'
+                    bat 'npx playwright install chromium'
+                    bat 'npx playwright test'
+                }
             }
         }
-        stage('Instalar Chromium') {
+
+        stage('Pruebas BDD (Cucumber)') {
             steps {
-                bat 'npx playwright install chromium'
-            }
-        }
-        stage('Pruebas') {
-            steps {
-                bat 'npm test'
+                dir('webspeakeasy}') {
+                    bat 'npm run test:bdd'
+                }
             }
         }
     }
+
     post {
         always {
-            archiveArtifacts artifacts: 'playwright-report/**', allowEmptyArchive: true
+            junit allowEmptyResults: true, testResults: 'webspeakeasy}/test-results/junit.xml,webspeakeasy}/bdd-results/cucumber-junit.xml'
+            publishHTML(target: [
+                allowMissing: true,
+                alwaysLinkToLastBuild: true,
+                keepAll: true,
+                reportDir: 'webspeakeasy}/playwright-report',
+                reportFiles: 'index.html',
+                reportName: 'Reporte de Playwright'
+            ])
         }
     }
 }

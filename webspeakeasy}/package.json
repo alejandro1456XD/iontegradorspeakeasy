@@ -8,9 +8,11 @@
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
     "test:report": "playwright show-report",
+    "test:bdd": "cucumber-js",
     "serve": "node tests/static-server.js"
   },
   "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
     "@playwright/test": "^1.65.2"
   }
 }
