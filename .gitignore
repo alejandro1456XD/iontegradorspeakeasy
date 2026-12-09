@@ -4,6 +4,7 @@ test-results/
 playwright-report/
 playwright/.cache/
 bdd-results/
+**/reports/serenity-js/
 npm-debug.log*
 
 # Flutter/Dart

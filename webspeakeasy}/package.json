@@ -13,6 +13,11 @@
   },
   "devDependencies": {
     "@cucumber/cucumber": "^13.3.0",
-    "@playwright/test": "^1.65.2"
+    "@playwright/test": "^1.65.2",
+    "@serenity-js/console-reporter": "^3.49.1",
+    "@serenity-js/core": "^3.49.1",
+    "@serenity-js/cucumber": "^3.49.1",
+    "@serenity-js/html-reporter": "^3.49.1",
+    "@serenity-js/web": "^3.49.1"
   }
 }

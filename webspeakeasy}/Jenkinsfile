@@ -36,6 +36,14 @@ pipeline {
                 reportFiles: 'index.html',
                 reportName: 'Reporte de Playwright'
             ])
+            publishHTML(target: [
+                allowMissing: true,
+                alwaysLinkToLastBuild: true,
+                keepAll: true,
+                reportDir: 'webspeakeasy}/reports/serenity-js',
+                reportFiles: 'index.html',
+                reportName: 'Reporte Serenity (BDD)'
+            ])
         }
     }
 }
