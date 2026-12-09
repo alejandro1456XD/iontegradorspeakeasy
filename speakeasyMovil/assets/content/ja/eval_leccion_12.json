@@ -1,0 +1,88 @@
+{
+  "lessonId": "ja-lesson-12",
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Completa: たなかさん__ せんせいです。",
+      "options": ["は", "を", "に"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "passage": "A: だれが がくせいですか。\nB: さとうさんが がくせいです。",
+      "question": "¿Quién es estudiante?",
+      "options": ["Sato", "Tanaka", "Yamada"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa 学生?",
+      "options": ["estudiante", "profesor", "persona"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cómo se lee 人?",
+      "options": ["hito", "watashi", "sensei"],
+      "answer": 0
+    },
+    {
+      "type": "write",
+      "prompt": "Escribe en japonés: 'Me gusta el agua.'",
+      "hint": "mizu ga suki desu",
+      "accept": ["みずが すきです。", "みずがすきです", "水が好きです", "水がすきです", "みずが好きです"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "¿Quién es estudiante?",
+      "tiles": ["だれ", "が", "がくせい", "ですか", "は"],
+      "answer": ["だれ", "が", "がくせい", "ですか"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "Hoy hace buen tiempo.",
+      "tiles": ["きょう", "は", "てんき", "が", "いいです", "を"],
+      "answer": ["きょう", "は", "てんき", "が", "いいです"]
+    },
+    {
+      "type": "listen",
+      "audio": "さとうさんは がくせいです。",
+      "question": "¿Qué dice la frase?",
+      "options": ["Sato es estudiante.", "Sato es profesor.", "Sato viene hoy."],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "たなかさんが きます。",
+      "question": "¿Qué dice la frase?",
+      "options": ["Viene Tanaka.", "Tanaka es profesor.", "Tanaka es estudiante."],
+      "answer": 0
+    },
+    {
+      "type": "write",
+      "skill": "listen",
+      "audio": "やまださんが きます。",
+      "prompt": "Escribe en japonés lo que escuchas.",
+      "hint": "yamada-san ga kimasu",
+      "accept": ["やまださんが きます。", "やまださんがきます", "山田さんが来ます", "山田さんがきます"]
+    },
+    {
+      "type": "speak",
+      "ja": "たなかさんは せんせいです。",
+      "romaji": "tanaka-san wa sensei desu.",
+      "es": "El señor Tanaka es profesor."
+    },
+    {
+      "type": "speak",
+      "ja": "わたしは がくせいです。",
+      "romaji": "watashi wa gakusei desu.",
+      "es": "Yo soy estudiante."
+    },
+    {
+      "type": "speak",
+      "ja": "きょうは てんきが いいです。",
+      "romaji": "kyou wa tenki ga ii desu.",
+      "es": "Hoy hace buen tiempo."
+    }
+  ]
+}

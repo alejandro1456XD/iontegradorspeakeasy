@@ -1,0 +1,18 @@
+{
+  "lessonId": "ja-lesson-09",
+  "exercises": [
+    {"type": "choice", "question": "Completa: ほん__ よみます。", "options": ["を", "に", "で"], "answer": 0},
+    {"type": "choice", "question": "¿Cómo se dice 'No como'?", "options": ["たべます", "たべません", "たべますか"], "answer": 1},
+    {"type": "choice", "passage": "A: あさ なんじに おきますか。\nB: しちじに おきます。", "question": "¿A qué hora se levanta B?", "options": ["A las 6", "A las 7", "A las 8"], "answer": 1},
+    {"type": "choice", "question": "¿Cómo se lee 行く?", "options": ["くる", "のむ", "いく"], "answer": 2},
+    {"type": "write", "prompt": "Escribe en japonés: 'Bebo agua.'", "hint": "mizu o nomimasu", "accept": ["みずを のみます。", "みずをのみます", "水を飲みます", "みずを飲みます", "水をのみます"]},
+    {"type": "tiles", "prompt": "¿Lees libros?", "tiles": ["ほん", "を", "よみます", "か", "は"], "answer": ["ほん", "を", "よみます", "か"]},
+    {"type": "tiles", "prompt": "No voy a la escuela.", "tiles": ["がっこう", "に", "いきません", "を"], "answer": ["がっこう", "に", "いきません"]},
+    {"type": "listen", "audio": "みずを のみます。", "question": "¿Qué dice la frase?", "options": ["Como pescado.", "Bebo agua.", "Voy a la escuela."], "answer": 1},
+    {"type": "listen", "audio": "なにを たべますか。", "question": "¿Qué dice la frase?", "options": ["¿Qué bebes?", "¿Adónde vas?", "¿Qué comes?"], "answer": 2},
+    {"type": "write", "skill": "listen", "audio": "がっこうに いきます。", "prompt": "Escribe en japonés lo que escuchas.", "hint": "gakkou ni ikimasu", "accept": ["がっこうに いきます。", "がっこうにいきます", "学校に行きます", "学校にいきます", "がっこうに行きます"]},
+    {"type": "speak", "ja": "みずを のみます。", "romaji": "mizu o nomimasu.", "es": "Bebo agua."},
+    {"type": "speak", "ja": "ほんを よみます。", "romaji": "hon o yomimasu.", "es": "Leo un libro."},
+    {"type": "speak", "ja": "ろくじに おきます。", "romaji": "rokuji ni okimasu.", "es": "Me levanto a las seis."}
+  ]
+}
