@@ -33,7 +33,14 @@ pipeline {
     post {
         always {
             junit allowEmptyResults: true, testResults: 'webspeakeasy}/test-results/junit.xml'
-            archiveArtifacts allowEmptyArchive: true, artifacts: 'webspeakeasy}/playwright-report/**'
+            publishHTML(target: [
+                allowMissing: true,
+                alwaysLinkToLastBuild: true,
+                keepAll: true,
+                reportDir: 'webspeakeasy}/playwright-report',
+                reportFiles: 'index.html',
+                reportName: 'Reporte de Playwright'
+            ])
         }
     }
 }
