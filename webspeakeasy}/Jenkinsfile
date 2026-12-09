@@ -23,6 +23,30 @@ pipeline {
                 }
             }
         }
+
+        stage('Deploy GitHub Pages') {
+            steps {
+                withCredentials([usernamePassword(credentialsId: 'github-pages-token', usernameVariable: 'GIT_USER', passwordVariable: 'GIT_TOKEN')]) {
+                    bat '''
+                        rmdir /s /q gh-pages-deploy 2>nul
+                        mkdir gh-pages-deploy
+                        xcopy "webspeakeasy}\\index.html" gh-pages-deploy\\ /Y
+                        xcopy "webspeakeasy}\\app.js" gh-pages-deploy\\ /Y
+                        xcopy "webspeakeasy}\\sw.js" gh-pages-deploy\\ /Y
+                        xcopy "webspeakeasy}\\data" gh-pages-deploy\\data\\ /E /I /Y
+
+                        cd gh-pages-deploy
+                        git init
+                        git checkout -b gh-pages
+                        git config user.email "jenkins@local"
+                        git config user.name "Jenkins CI"
+                        git add .
+                        git commit -m "Deploy automatico desde build %BUILD_NUMBER%"
+                        git push --force https://%GIT_USER%:%GIT_TOKEN%@github.com/alejandro1456XD/iontegradorspeakeasy.git gh-pages:gh-pages
+                    '''
+                }
+            }
+        }
     }
 
     post {
